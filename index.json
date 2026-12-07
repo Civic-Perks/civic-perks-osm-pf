@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "PF",
+  "name": "\u00cele de Clipperton"
+ },
+ "at": "2026-12-07T19:48:35Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 19,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 19,
+   "bytes": 1615,
+   "south": 10.2874,
+   "north": 10.3088
+  }
+ ],
+ "bytes": 1615,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 10,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 10,
+    "bytes": 1056,
+    "south": 10.2908,
+    "north": 10.3179
+   }
+  ],
+  "bytes": 1056,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-pf",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 8
+}
