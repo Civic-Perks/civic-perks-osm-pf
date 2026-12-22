@@ -4,7 +4,7 @@
   "iso": "PF",
   "name": "\u00cele de Clipperton"
  },
- "at": "2026-12-07T19:48:35Z",
+ "at": "2026-12-22T04:04:39Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -22,6 +22,8 @@
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 10,
   "parts": [
    {
@@ -32,12 +34,11 @@
     "north": 10.3179
    }
   ],
-  "bytes": 1056,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 1056
  },
  "repository": "civic-perks-osm-pf",
  "repositoryOf": 1,
  "repositoryIndex": 1,
+ "transport": null,
  "cells": 8
 }
